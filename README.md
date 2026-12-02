@@ -19,7 +19,7 @@
 
 - 2026-12-02：仓库由用户创建（DYD-Tech/whats-trending，空仓库，主分支 main）。
 - 2026-12-02：五个模块（中文）安装完成并通过审计：规则与技能文件经 GitHub 读取接口逐个取回、SHA-256 与安装记录核对无误；清晰沟通规则已并入 AGENTS.md 入口区块；安装记录定稿（17 项）。源仓库：DYD-Tech/agent-rules-and-skills 提交 1738e15ca23d04eadc82a681a5439dcdbba66702；清晰沟通来自 DYD-Tech/communication-skills main 提交 7b4342395663a40033b203b39d3c7b4b57c82e59。
-- 2026-12-02：网站 v1 完成：`web/index.html` 为首版榜单页面（今日跨平台最火 + 按话题分组 + 六平台当日榜单 + 诚实缺口说明），数据于约 14:00 UTC 抓取并逐条核对；每日抓取工具 `tools/fetch-daily.py` 已验证可用（见 `web/README.md`）。待首次推送到 main，用户审阅。
+- 2026-12-02：网站 v1 完成：`web/index.html` 为首版榜单页面（今日跨平台最火 + 按话题分组 + 六平台当日榜单 + 诚实缺口说明），数据于约 14:00 UTC 抓取并逐条核对；每日抓取工具 `tools/fetch-daily.py` 已验证可用（见 `web/README.md`）。已推送到 main（提交 f307181b4ef9d0603d5565492d792645bc718015，2026-12-02 14:20 UTC），待用户审阅。
 
 ## 项目规则与技能
 
