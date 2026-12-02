@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>今日热榜 · whats-trending</title>
+<meta name="description" content="每天展示 X、Facebook、Reddit、Bluesky、YouTube、Instagram 六个平台最热的话题，按话题分类。">
+<style>
+  :root { --ink: #1a1a1a; --muted: #666; --line: #e5e5e5; --accent: #2563eb; --chip: #f0f4ff; }
+  * { box-sizing: border-box; }
+  body { font-family: system-ui, -apple-system, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; max-width: 760px; margin: 0 auto; padding: 24px 20px 64px; color: var(--ink); line-height: 1.7; }
+  header { border-bottom: 2px solid var(--ink); padding-bottom: 16px; margin-bottom: 8px; }
+  h1 { font-size: 30px; margin: 0 0 4px; }
+  header p { margin: 4px 0; color: var(--muted); }
+  .date { font-size: 15px; color: var(--ink); font-weight: 600; }
+  h2 { font-size: 20px; margin: 32px 0 8px; padding-top: 8px; border-top: 1px solid var(--line); }
+  h2:first-of-type { border-top: none; }
+  h3 { font-size: 16px; margin: 20px 0 6px; }
+  .note { font-size: 13px; color: var(--muted); }
+  .cross { border: 1px solid var(--line); border-left: 4px solid var(--ink); border-radius: 6px; padding: 12px 14px; margin: 10px 0; }
+  .cross h3 { margin: 0 0 4px; font-size: 17px; }
+  .cross p { margin: 2px 0; }
+  .plat { display: inline-block; background: var(--chip); color: var(--accent); border-radius: 4px; padding: 0 7px; margin-right: 4px; font-size: 13px; font-weight: 600; }
+  .tag { display: inline-block; background: #f5f5f5; color: #555; border-radius: 4px; padding: 0 7px; margin-right: 4px; font-size: 13px; }
+  ol, ul { padding-left: 22px; margin: 6px 0; }
+  li { margin: 7px 0; }
+  li .meta { color: var(--muted); font-size: 13px; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .src { font-size: 13px; color: var(--muted); }
+  .gap { background: #fff8e6; border: 1px solid #f0dfa0; border-radius: 6px; padding: 12px 14px; margin: 10px 0; }
+  .gap h3 { margin-top: 0; }
+  footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted); }
+  .topics { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; }
+  .topics a { background: var(--chip); border-radius: 16px; padding: 3px 12px; font-size: 14px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>今日热榜</h1>
+  <p class="date">2026年12月2日（星期三）</p>
+  <p>每天展示 X、Facebook、Reddit、Bluesky、YouTube、Instagram 六个平台最热的话题，按话题分类。数据于 2026-12-02 约 14:00 UTC（北京时间 22:00）抓取，每天更新一次。</p>
+  <nav class="topics" aria-label="按话题看">
+    <a href="#topic-ai">AI / 科技</a>
+    <a href="#topic-money">钱 / 财经</a>
+    <a href="#topic-ent">娱乐</a>
+    <a href="#topic-sports">体育</a>
+    <a href="#topic-politics">时政</a>
+    <a href="#topic-life">生活 / 科学</a>
+  </nav>
+</header>
+
+<h2>今日跨平台最火</h2>
+<p class="note">同一话题在多个平台同时出现，互相印证。3 个平台都出现才是真火；只在一个平台火，可能是局部噪音。</p>
+
+<div class="cross">
+  <h3>Michael Caine 去世，享年 93 岁</h3>
+  <p><span class="plat">X</span><span class="plat">Reddit</span><span class="plat">Facebook</span> 三个平台同时在榜 —— 今日唯一三平台印证的话题。</p>
+  <p class="src">X 全球榜单（Endless）；Reddit r/movies 头条；Facebook 英国区 12 月 1 日热门帖子（UNILAD “We've lost an icon 💔”、The Sun “Heartbreaking news just in.”）。</p>
+</div>
+
+<div class="cross">
+  <h3>Warren Buffett：捐出 99% 财富，只留 1% 给子女</h3>
+  <p><span class="plat">X</span><span class="plat">Reddit</span> 两个平台同时在榜。</p>
+  <p class="src">X：当日推文数最高，316.0K 条（GetDayTrends）。Reddit：r/AskReddit 今日提问第一名；r/todayilearned：接受捐赠的五家基金会已收到价值约 600 亿美元的伯克希尔股票。</p>
+</div>
+
+<div class="cross">
+  <h3>Nvidia 芯片风波</h3>
+  <p><span class="plat">Bluesky</span><span class="plat">YouTube</span> 两个平台同时在榜。</p>
+  <p class="src">Bluesky：Alice Huang-linked Nvidia chips，3,541 帖（官方热榜第一）。YouTube 美国区第 5 名：Jimmy Kimmel《Trump's Deep Ties to Nvidia Exposed》，每小时 193,169 次观看。</p>
+</div>
+
+<h2 id="topic-ai">按话题：AI / 科技</h2>
+<ul>
+  <li><b>Nvidia 芯片风波</b> <span class="tag">AI / 科技</span> —— Bluesky 官方热榜第 1 名（3,541 帖）；YouTube Jimmy Kimmel 相关视频美国区第 5 名。</li>
+  <li><b>11 月成为首个平均气温超过 2°C 的月份</b> <span class="tag">科学</span> —— Bluesky 第 10 名，768 帖；哥白尼数据显示该月全球平均气温突破巴黎协定上限。</li>
+</ul>
+
+<h2 id="topic-money">按话题：钱 / 财经</h2>
+<ul>
+  <li><b>Warren Buffett 捐出 99% 财富</b> <span class="tag">钱 / 财经</span> —— X 当日推文数最高（316.0K）；Reddit r/AskReddit、r/todayilearned 同时在榜。</li>
+</ul>
+
+<h2 id="topic-ent">按话题：娱乐</h2>
+<ul>
+  <li><b>Michael Caine 去世，93 岁</b> <span class="tag">娱乐</span> —— X、Reddit、Facebook 三平台在榜。</li>
+  <li><b>#FNS歌謡祭</b> <span class="tag">娱乐</span> —— X 全球榜单第 1 名，222.1K 推文（日本富士电视台音乐节目，当日全球榜单以日本话题为主）。</li>
+  <li><b>复仇者联盟</b> <span class="tag">娱乐</span> —— Bluesky：“There were six of us” 梗图第 5 名（456 帖）；《Avengers: Doomsday》未公布角色消息第 8 名（2,219 帖）。</li>
+  <li><b>MrBeast 开兰博基尼环游地球</b> <span class="tag">娱乐</span> —— YouTube 美国区第 3 名，每小时 309,153 次观看，总观看 9,708 万。</li>
+  <li><b>《The Take》官方预告</b> <span class="tag">娱乐</span> —— YouTube 美国区第 7 名，每小时 116,522 次观看；Netflix 出品。</li>
+  <li><b>Voltron、星战《Starfighter》预告</b> <span class="tag">娱乐</span> —— YouTube 美国区第 19、24 名。</li>
+  <li><b>Pretty Little Liars -A messages</b> <span class="tag">娱乐</span> —— Instagram 本周 Reels 趋势第 1 名，32 位创作者在发。</li>
+</ul>
+
+<h2 id="topic-sports">按话题：体育</h2>
+<ul>
+  <li><b>英超 2006 年 12 月最佳进球提名</b> <span class="tag">体育</span> —— Facebook 英国区 12 月 1 日热门帖子第 2 名（Premier League 官方短视频）。</li>
+  <li><b>MLB 可能停摆</b> <span class="tag">体育</span> —— Bluesky 第 9 名，488 帖；球队老板与球员工会就工资帽争执。</li>
+  <li><b>灰熊 vs 76 人全场集锦</b> <span class="tag">体育</span> —— YouTube 美国区第 10 名，每小时 101,321 次观看。</li>
+</ul>
+
+<h2 id="topic-politics">按话题：时政</h2>
+<ul>
+  <li><b>FBI 局长被特朗普解雇后警告下属</b> <span class="tag">时政</span> —— YouTube 美国区第 1 名，每小时 384,560 次观看（MS NOW，239 万总观看）。</li>
+  <li><b>美国国会支持以色列</b> <span class="tag">时政</span> —— Bluesky 第 3 名，2,792 帖。</li>
+  <li><b>德国军队永久驻扎立陶宛</b> <span class="tag">时政</span> —— Reddit r/worldnews 头条。</li>
+  <li><b>教宗谴责以色列定居者袭击西岸教堂</b> <span class="tag">时政</span> —— Reddit r/worldnews。</li>
+  <li><b>美军舰机包围伊朗</b> <span class="tag">时政</span> —— YouTube 美国区第 9 名，每小时 105,269 次观看。</li>
+</ul>
+
+<h2 id="topic-life">按话题：生活 / 科学</h2>
+<ul>
+  <li><b>12 月第一天</b> <span class="tag">生活</span> —— Bluesky 第 4 名，2,323 帖；开降临节日历、做节日计划。</li>
+  <li><b>13% 的肺癌患者从不吸烟</b> <span class="tag">科学</span> —— Reddit r/science 头条，一项 106,029 人的研究。</li>
+  <li><b>治愈系 Reels</b> <span class="tag">生活</span> —— Instagram 本周热门：31 岁护士的晨间 routine，280 万观看；“Slowed Acoustic 'The Night We Met'”150 位创作者在用。</li>
+</ul>
+
+<h2 id="x">X（推特）</h2>
+<p class="src">来源：<a href="https://getdaytrends.com/1/">GetDayTrends 全球榜</a>（约 1 小时前快照）与 <a href="https://endless.app/radar">Endless 全球榜单</a> 互相印证。X 没有免费官方接口，也没有公开免登录热榜页，这两个来源转发的都是 X 自己的榜单。</p>
+<ol>
+  <li><b>#FNS歌謡祭</b> <span class="meta">222.1K 推文</span></li>
+  <li><b>#日本全国僕カワ君カワ</b> <span class="meta">12.2K 推文</span></li>
+  <li><b>#今宵はFNSでブラザータイム</b> <span class="meta">13.1K 推文</span></li>
+  <li><b>スワンソング</b> <span class="meta">13.0K 推文</span></li>
+  <li><b>#แกล้งเข้าใจByTLE</b> <span class="meta">49.0K 推文</span></li>
+  <li><b>TLE PRETEND OUT NOW</b> <span class="meta">61.4K 推文</span></li>
+  <li><b>ケンティー</b> <span class="meta">11.0K 推文</span></li>
+</ol>
+<p class="note">另外：Warren Buffett 当日推文数最高（316.0K），但按热度排在第 40 位；Michael Caine 同时出现在 Endless 全球榜单。今日全球榜单以日本话题为主。</p>
+
+<h2 id="facebook">Facebook</h2>
+<p class="src">来源：<a href="https://app.fanpagekarma.com/social-media-index?0&amp;region=GB">Fanpage Karma 社会媒体指数（英国区）</a>。注意：Facebook 没有官方公开热榜；这是<b>昨天（12 月 1 日）</b>的数据，只统计 1,000 个最大主页，不是实时全站榜单。</p>
+<h3>昨日热门帖子（按互动排序）</h3>
+<ol>
+  <li><b>Sky News</b> —— 一张无文字照片（12 月 1 日 18:21）</li>
+  <li><b>Premier League</b> —— 短视频：“你见过最棒的进球合集？2006 年 12 月最佳进球提名”（12 月 1 日 13:03）</li>
+  <li><b>UNILAD</b> —— “We've lost an icon 💔”（12 月 1 日 18:00）</li>
+  <li><b>The Sun</b> —— “Heartbreaking news just in.”（12 月 1 日 17:59）</li>
+  <li><b>Premier League</b> —— “欢迎 Sol Campbell 入选英超名人堂”（12 月 1 日 9:00）</li>
+</ol>
+<h3>昨日互动率最高的主页</h3>
+<ol>
+  <li><b>The Sun</b> <span class="meta">互动率 3.73%</span></li>
+  <li><b>The Mirror</b> <span class="meta">互动率 3.23%</span></li>
+  <li><b>Sky News</b> <span class="meta">互动率 1.40%</span></li>
+</ol>
+
+<h2 id="reddit">Reddit</h2>
+<p class="src">来源：<a href="https://www.trendingsoup.com/rtrends">Trending Soup</a>（12 月 2 日 12:42 UTC 更新，各版块前 20 条，只显示标题，无公开分数）。Reddit 官方 JSON 接口从本站服务器 IP 被封禁（403），今日改用此来源；官方 r/popular 未直接读取。</p>
+<ol>
+  <li><b>r/AskReddit</b> —— <a href="https://www.reddit.com/r/AskReddit/">Warren Buffett pledged 99% of his wealth to philanthropy and only 1% to his children, what are your thoughts on this?</a></li>
+  <li><b>r/movies</b> —— <a href="https://www.reddit.com/r/movies/">Michael Caine Dies: Oscar-Winning Star Of ‘Hannah And Her Sisters’, ‘Alfie’ And Batman Franchise Was 93.</a></li>
+  <li><b>r/science</b> —— <a href="https://www.reddit.com/r/science/">13% of lung cancer cases never smoked, study of 106,029 people finds</a></li>
+  <li><b>r/worldnews</b> —— <a href="https://www.reddit.com/r/worldnews/">German troops to be permanently deployed in Lithuania amid Russian threat</a></li>
+  <li><b>r/worldnews</b> —— <a href="https://www.reddit.com/r/worldnews/">Pope condemns Israeli settler attacks on West Bank churches as racist and anti-Christian</a></li>
+  <li><b>r/todayilearned</b> —— <a href="https://www.reddit.com/r/todayilearned/">TIL the five foundations receiving Warren Buffett's charitable donations had received Berkshire Hathaway shares worth about $60 billion</a></li>
+  <li><b>r/Music</b> —— <a href="https://www.reddit.com/r/Music/">Darius Rucker criticizes the Rock Hall for denying Hootie &amp; the Blowfish an induction</a></li>
+  <li><b>r/memes</b> —— <a href="https://www.reddit.com/r/memes/">Emotional damage</a></li>
+</ol>
+
+<h2 id="bluesky">Bluesky</h2>
+<p class="src">来源：Bluesky 官方公开接口 <a href="https://bsky.app/">getTrends</a>（public.api.bsky.app，不用登录、不用 key），约 14:00 UTC 抓取。帖子数、分类、热度状态均为官方给出。</p>
+<ol>
+  <li><b><a href="https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/a4c1b75a716f">Alice Huang-linked Nvidia chips</a></b> <span class="meta">3,541 帖 · 科技 · 进行中</span><br><span class="meta">文件显示近 400 台装有顶级 AI 芯片的服务器流向与黄氏家族有关的中国公司。</span></li>
+  <li><b><a href="https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b7a11c889bf7">Nick Fuentes kicked out of Chicago restaurant</a></b> <span class="meta">107 帖 · 政治 · 已饱和</span></li>
+  <li><b><a href="https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6892efa81150">Congressional support for Israel</a></b> <span class="meta">2,792 帖 · 政治 · 降温中</span></li>
+  <li><b><a href="https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/711a19a7a242">First day of December</a></b> <span class="meta">2,323 帖 · 文化 · 降温中</span></li>
+  <li><b><a href="https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/3cb02f46b89d">"There were six of us" Avengers meme</a></b> <span class="meta">456 帖 · 娱乐 · 降温中</span></li>
+  <li><b><a href="https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/2833fe578505">John Wayne's racist interview comments</a></b> <span class="meta">1,192 帖 · 文化 · 降温中</span></li>
+  <li><b><a href="https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/abcd47158c3c">Rat-boosting nut spreading in Chicago</a></b> <span class="meta">452 帖 · 其他 · 降温中</span></li>
+  <li><b><a href="https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e8c214304f07">Avengers: Doomsday surprise characters reported</a></b> <span class="meta">2,219 帖 · 娱乐 · 降温中</span></li>
+  <li><b><a href="https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/448761a872d2">Possible MLB lockout</a></b> <span class="meta">488 帖 · 体育 · 降温中</span></li>
+  <li><b><a href="https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/892aad2d4d59">November becomes first month above 2C</a></b> <span class="meta">768 帖 · 科技 · 降温中</span></li>
+</ol>
+
+<h2 id="youtube">YouTube</h2>
+<p class="src">来源：<a href="https://vidiq.com/youtube-trends/">vidIQ YouTube Trends（美国区）</a>，每小时更新，按每小时观看量排序。YouTube 通用热榜页已于 2025 年 7 月取消，现为按分类的 Charts；这里是“涨得最快”的视频榜，不是官方榜单。</p>
+<ol>
+  <li><b><a href="https://www.youtube.com/watch?v=vXd67-hiVa8">STUNNING: FBI chief FIRED by Trump WARNS agents blindly loyal to Trump</a></b> <span class="meta">MS NOW · 每小时 384,560 次观看 · 总观看 239 万 · 12 月 2 日发布</span></li>
+  <li><b><a href="https://www.youtube.com/watch?v=zmNjO6eyKWI">Maan Jao Na (Official Video)</a></b> <span class="meta">Hit Music · 每小时 325,146 次观看 · 总观看 208 万 · 11 月 30 日发布</span></li>
+  <li><b><a href="https://www.youtube.com/watch?v=6C-xmYnZ_Rc">Drive Around Earth In Lamborghini, Keep It!</a></b> <span class="meta">MrBeast · 每小时 309,153 次观看 · 总观看 9,708 万 · 11 月 28 日发布</span></li>
+  <li><b><a href="https://www.youtube.com/watch?v=UUDSGKEiwsA">Senate Dems Stick with Schumer, Knicks Blow Off Trump &amp; Don Jr. Gets a Boo-Boo</a></b> <span class="meta">The Daily Show · 每小时 195,940 次观看 · 总观看 152 万 · 12 月 2 日发布</span></li>
+  <li><b><a href="https://www.youtube.com/watch?v=QWYH78SCHcM">Trump’s Deep Ties to Nvidia Exposed, He Blames the Scandal on Biden &amp; the MAGA-Verse's Newest Star</a></b> <span class="meta">Jimmy Kimmel Live · 每小时 193,169 次观看 · 总观看 112 万 · 12 月 2 日发布</span></li>
+  <li><b><a href="https://www.youtube.com/watch?v=1n1pDyakEb0">Kyle Kennedy died of ‘complications of blunt force injuries’, medical examiner says</a></b> <span class="meta">NBC News · 每小时 117,342 次观看 · 总观看 78 万 · 12 月 1 日发布</span></li>
+  <li><b><a href="https://www.youtube.com/watch?v=XR0zx5NUu-I">The Take | Official Teaser</a></b> <span class="meta">Netflix · 每小时 116,522 次观看 · 总观看 543 万 · 12 月 1 日发布</span></li>
+  <li><b><a href="https://www.youtube.com/watch?v=k-OGzQN2tBU">Europe just hit THE turning point..</a></b> <span class="meta">Asmongold Clips · 每小时 110,733 次观看 · 总观看 164 万 · 12 月 1 日发布</span></li>
+  <li><b><a href="https://www.youtube.com/watch?v=tTgUDV8GfJI">US Warships &amp; Jets Surround Iran As Trump Rejects Deal With Tehran! Final Strike Countdown Begins</a></b> <span class="meta">The Daily Jagran · 每小时 105,269 次观看 · 总观看 42 万 · 12 月 2 日发布</span></li>
+  <li><b><a href="https://www.youtube.com/watch?v=sTB7e_D5V48">GRIZZLIES at 76ERS | FULL GAME HIGHLIGHTS | December 1, 2026</a></b> <span class="meta">NBA · 每小时 101,321 次观看 · 总观看 89 万 · 12 月 2 日发布</span></li>
+</ol>
+<p class="note">同日其他热门：GTA 6 评测第 12 名；Voltron 预告第 19 名；《Star Wars: Starfighter》预告第 24 名；60 Minutes 伯克希尔接班人第 41 名。</p>
+
+<h2 id="instagram">Instagram</h2>
+<p class="src">来源：<a href="https://virlo.ai/reels">Virlo Reels 趋势</a>，2026 年 12 月 2 日更新。注意：Instagram 没有官方公开热榜；这是<b>本周</b>趋势（非当日），样本为 Virlo 追踪的创作者，266 位创作者共发了以下 6 个趋势。</p>
+<ol>
+  <li><b>Pretty Little Liars -A messages</b> <span class="meta">32 位创作者在发 · 9 月 28 日开始</span></li>
+  <li><b>Sean O'Pry snapping fingers meme</b> <span class="meta">30 位创作者在发 · 10 月 1 日开始</span></li>
+  <li><b>Slowed Acoustic 'The Night We Met'</b> <span class="meta">150 位创作者在发 · 10 月 4 日开始</span></li>
+  <li><b>Wizard Cat at Keyboard</b> <span class="meta">27 位创作者在发 · 10 月 13 日开始</span></li>
+  <li><b>Teaching him new habits</b> <span class="meta">21 位创作者在发 · 10 月 8 日开始</span></li>
+  <li><b>Sheldon Lee Cooper You Dog</b> <span class="meta">6 位创作者在发 · 9 月 30 日开始</span></li>
+</ol>
+<p class="note">本周热门 Reels 例子：31 岁护士的晨间 routine（280 万观看）、高蛋白早餐贝果（11.4 万观看）。</p>
+
+<div class="gap">
+  <h3>今天没拿到的数据（诚实说明）</h3>
+  <ul>
+    <li><b>Reddit 官方接口</b>：本站服务器 IP 被 Reddit 封禁（403），官方 JSON 接口今日不可用，改用 Trending Soup（只有标题，无分数）。</li>
+    <li><b>X</b>：Endless 全球榜单不显示推文数，数字来自 GetDayTrends；X 本身没有免费官方接口。</li>
+    <li><b>Facebook</b>：没有免费、实时、全站的热榜；只有昨日的英国区大主页数据。</li>
+    <li><b>Instagram</b>：没有官方榜单；Virlo 是本周抽样趋势，不是“今日最火 Reels”。</li>
+    <li><b>YouTube</b>：美国区数据，非全球；按每小时观看量排序，不是官方榜单顺序。</li>
+  </ul>
+</div>
+
+<footer>
+  <p><b>方法</b>：每天一次，从各平台自己的公开页面或接口抓取当日最热内容，不用第三方聚合器；同一话题在多个平台出现才算互相印证；每条内容都链接到来源。完整来源清单见 <a href="https://github.com/DYD-Tech/whats-trending/blob/main/doc/调研/来源清单.md">doc/调研/来源清单.md</a>。</p>
+  <p><b>数据口径</b>：各平台数字口径不同（推文数、帖子数、每小时观看量、互动率），不能直接跨平台比较多少；“跨平台最火”只看同一话题上了几个平台。</p>
+  <p>whats-trending · 公开网站 · <a href="https://github.com/DYD-Tech/whats-trending">GitHub 仓库</a> · 托管 Cloudflare Pages</p>
+</footer>
+</body>
+</html>
